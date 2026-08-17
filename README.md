@@ -1,3 +1,5 @@
+
+
 # AHEAD: Automated platform for high-efficiency electrolyzer adaptive channel design 
 
 ## Introduction
@@ -88,8 +90,9 @@ The script will:
 ### Model Training and Evaluation
 To run training and evaluation:
 ```bash
-python main.py --config config_*.yaml
-nohup python main.py --config config_*.yaml > output_*.log 2>&1 &
+# Use a specific configuration file, for example config_gin.yaml
+python main.py --config config_gin.yaml
+nohup python main.py --config config_gin.yaml > output_gin.log 2>&1 &
 ```
 
 ### Supported Models
